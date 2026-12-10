@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
 <meta charset="UTF-8">
 <meta http-equiv="refresh" content="300">
@@ -17,7 +17,7 @@
         top: 50%;
         left: 50%;
         width: 940px;
-        height: 725px;
+        height: 760px;
         overflow: hidden;
         transform-origin: center;
     }
@@ -34,6 +34,7 @@
 </head>
 
 <body>
+
     <div class="container" id="display">
         <iframe src="https://nordic-pulse.com/fr/centres/CA/QC/Mont-Tremblant">
         </iframe>
@@ -43,7 +44,7 @@
     function resize() {
         const scale = Math.min(
             window.innerWidth / 940,
-            window.innerHeight / 725
+            window.innerHeight / 760
         );
 
         document.getElementById("display").style.transform =
@@ -53,5 +54,6 @@
     window.addEventListener("resize", resize);
     resize();
 </script>
+
 </body>
 </html>
